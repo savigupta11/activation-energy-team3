@@ -6,5 +6,3 @@
 - analyze.py : analysis and plots
 - report.pdf : project report
 
-Run inside part1/ or part3/: `python3 make.py`, then
-`lmp -in in.poly -var tag <name>` (e.g. linear_52, tailed_214)
